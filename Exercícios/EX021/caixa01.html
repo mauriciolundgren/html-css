@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caixas - Box Level</title>
+
+<style>
+    body {
+        box-align: center;
+        margin: auto;
+    }
+    h1 { /* BOX LEVEL */
+        text-align: center;
+        background-color: lightgrey;
+        height: 300px;
+        width: 300px;
+        border: 5px groove blue; /* SHORT CODE LARGURA ESTILO COR */
+
+        padding: 20px 30px 30px 30px; /* SENTIDO HORÁRIO - PODE SER APENAS UM VALOR PARA TODOS OU 2 VALORES (SUP INF E LATERAIS) */
+
+        margin: 20px auto 40px auto; /* SHORT CODE HORARIO AURO PARA CENTRALIZAR*/
+
+        outline: 5px dashed black ; /* ESPESSURA ESTILO COR */
+        
+    }
+
+    a { /* INLINE LEVEL */ 
+        border-width: 5px;
+        border-style: solid;
+        padding: 10px 50px 10px 50px;
+    }
+</style>
+
+</head>
+<body>
+    <h1>Exemplos de Caixas Box Level</h1>
+    <p>Parágrafos tbm são Box Level, mas os <a href="#">links são exemplos de inline level</a>. Vamos ver como tudo isso funciona.</p>
+</body>
+</html>
